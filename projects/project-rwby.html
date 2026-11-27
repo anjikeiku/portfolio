@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Verified</title>
+        <title>Project RWBY</title>
 
         <link href="../css/styles.css" rel="stylesheet" type="text/css">
 
@@ -15,6 +15,10 @@
         <script src="../js/components.js" defer></script>
         <script src="../js/project-data.js" defer></script>
         <script src="../js/project-page.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+        <!--MAP RESIZER-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js" defer></script>
+        <script src="../js/map-resize.js" defer></script>
     </head>
 
     <body data-project="project-rwby">
@@ -40,14 +44,68 @@
 
             <div class="linebreak"></div>
 
-            <!--PROJECT DESCRIPTION-->
-            <div class="project-description">
+            <!--PROJECT INTRODUCTION-->
+            <div class="project-intro">
                 <p>
                     RWBY is an American 3D Anime series created by Monty Oum for Rooster Teeth.
                     <span class="bold pink">Project RWBY</span> is a series of redesigns of the four main characters, mainly inspired by their debut costumes.
                 </p>
             </div>
+        </div>
 
+            <!--PROJECT-->
+            <h3 id="section" class="text-center">
+                Select your character!
+            </h3>
+
+            <!--CHARACTER SELECT-->
+            <div class="gallery-rwby">
+                <div class="rwby-character rwby-red img-border lightbox-trigger">
+                    <div class="gradient-black"></div>
+                    
+                    <img class="symbol-white" src="../images/rwby-r.svg">
+                    
+                    <img class="character"
+                    data-gallery="character-select"
+                    src="../images/rwby-ruby-transparent.png"
+                    alt="Ruby Rose">
+                </div>
+
+                <div class="rwby-character rwby-white img-border lightbox-trigger">
+                    <div class="gradient-black"></div>
+                    
+                    <img class="symbol-white" src="../images/rwby-w.svg">
+                    
+                    <img class="character"
+                    data-gallery="character-select"
+                    src="../images/rwby-weiss-transparent.png"
+                    alt="Weiss Schnee">
+                </div>
+                
+                <div class="rwby-character rwby-black img-border lightbox-trigger">
+                    <div class="gradient-black"></div>
+                    
+                    <img class="symbol-white" src="../images/rwby-b.svg">
+                    
+                    <img class="character"
+                    data-gallery="character-select"
+                    src="../images/rwby-blake-transparent.png"
+                    alt="Blake Belladonna">
+                </div>
+
+                <div class="rwby-character rwby-yellow img-border lightbox-trigger">
+                    <div class="gradient-black"></div>
+                    
+                    <img class="symbol-white" src="../images/rwby-y.svg">
+                    
+                    <img class="character"
+                    data-gallery="character-select"
+                    src="../images/rwby-yang-transparent.png"
+                    alt="Yang Xiaolong">
+                </div>             
+            </div>
+        
+        <div class="wrapper">
             <!--PROJECT ROLE-->
             <div id="project-role" class="container">
                 <div>
