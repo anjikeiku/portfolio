@@ -11,12 +11,13 @@
         <script src="js/back-to-top.js" defer></script>
         <script src="js/components.js" defer></script>
         <script src="js/project-search.js" defer></script>
+        <script src="js/scroll-markers.js" defer></script>
         
         <title>Home</title> 
         <meta charset="utf-8">
     </head>
    
-    <body>      
+    <body class="body-pink">      
         <!--HEADER-->
         <div id="header"></div>           
         
@@ -38,35 +39,39 @@
                 </a>
             </div>
         </div>
+        
+        <div class="drop-shadow">
+            <div id="opening" class="scalloped-bottom scallop-white">
+                <h1>Beeeee not afraid!</h1>     
+                    <h3 class="specialty">
+                        <ul>
+                            <li>graphics</li>
+                            <li>illustration</li>
+                            <li>3D design</li>
+                        </ul>
+                    </h3>
 
-        <div class="wrapper">
-            <h1>Beeeee not afraid!</h1>     
-            <h3 class="specialty">
-                <ul>
-                    <li>graphics</li>
-                    <li>illustration</li>
-                    <li>3D design</li>
-                </ul>
-            </h3>
+                <!--SEARCH BAR-->
+                <div class="search-box">
+                    <div>
+                        <h3 class="text-center">Looking for a specific project?</h3>
+                    </div>
 
-            <!--SEARCH BAR-->
-            <div class="search-box">
-                <div>
-                    <h3>Looking for a specific project?</h3>
-                </div>
-
-                <div class="row">
-                    <form onsubmit="return false;">
-                        <input
-                            type="text"
-                            id="input-box"
-                            placeholder="Type here..."
-                            autocomplete="off"
-                        >
-                    </form>
+                    <div class="row">
+                        <form onsubmit="return false;">
+                            <input
+                                type="text"
+                                id="input-box"
+                                placeholder="Type here..."
+                                autocomplete="off"
+                            >
+                        </form>
+                    </div>
                 </div>
             </div>
+        </div>        
 
+        <div class="wrapper">
             <!-- PROJECT GRID -->
             <div class="project-grid" id="project-grid">
             </div>
@@ -75,12 +80,11 @@
                 No Projects Found
             </p>
         
-        <button class="button-pink">
-            <a href="works.html">
-                <p>Other Works!</p>
-            </a>
-        </button>
-
+            <button class="button-pink">
+                <a href="works.html">
+                    <p>Other Works!</p>
+                </a>
+            </button>
         </div>
         
         <!--FOOTER-->
