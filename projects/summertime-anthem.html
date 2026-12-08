@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Project Title</title>
+
+        <link href="../css/styles.css" rel="stylesheet" type="text/css">
+
+        <!--EXTERNAL SCRIPT REFERENCE-->
+        <script src="../js/site-config.js" defer></script>
+        <script src="../js/back-to-top.js" defer></script>
+        <script src="../js/components.js" defer></script>
+        <script src="../js/project-data.js" defer></script>
+        <script src="../js/project-page.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+
+        <!--MAP RESIZER-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js" defer></script>
+        <script src="../js/map-resize.js" defer></script>
+    </head>
+
+    <body data-project="summertime-anthem">
+
+        <!--HEADER-->
+        <div id="header"></div>
+
+        <!--PROJECT BACKGROUND VIDEO-->
+        <div class="video-container">
+            <video class="heading-video" autoplay muted loop playsinline>
+                <source src="../videos/project-bg.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!--PROJECT HEADER-->
+        <div class="wrapper">
+
+            <!-- PROJECT CONTENT -->
+            <main id="project-content">
+                <div class="container">
+                    <h1 id="project-name"></h1>
+
+                    <div id="project-tags"></div>
+                </div>
+            </main>
+
+            <div class="linebreak"></div>
+
+            <!--PROJECT INTRODUCTION-->
+            <div class="project-intro">
+                <p>
+                    Inspired by summery, frutiger aero aesthetics and early y2k fashion,
+                    <span class="bold pink">Summertime Anthem</span> is a costume and
+                    banner design dedicated to Vocaloid voicebank Hatsune Miku as she
+                    celebrates her 19th anniversary as of August 2026. 
+                </p>
+            </div>
+        </div>
+
+        <!--PROJECT CONTENT-->
+        <div class="wrapper">
+            <div class="image-container">
+                <img class="img-border lightbox-trigger"
+                src="../images/summertime-anthem.png"
+                alt="Summertime Anthem banner">
+            </div>
+
+            <!--SPEEDPAINT-->
+            <div class="container">
+                <iframe class="embed-youtube-video img-border"
+                src="https://www.youtube.com/embed/lz60xcdEQi8?si=dsJFtQ8CKj9W74l8"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media; 
+                gyroscope; 
+                picture-in-picture; 
+                web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            
+
+            <!--ROW GRID-->
+            <div id="brochure" class="gallery-grid">
+                <img class="img-border lightbox-trigger"
+                    data-gallery="summertime-anthem"
+                    src="../images/summertime-anthem-sketch.webp"
+                    alt="Summertime Anthem Rough sketch and Base colors">
+            </div>
+        </div>        
+        
+
+        <!--PROJECT ROLE-->
+        <div class="wrapper">
+            <div id="project-role" class="container">
+                <div>
+                    <p>Project</p>
+                    <h2>Summertime Anthem</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
+        </div>
+
+        <!--FOOTER-->
+        <div id="footer"></div>
+
+    </body>
+</html>

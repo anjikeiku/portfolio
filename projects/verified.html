@@ -15,14 +15,20 @@
         <script src="../js/components.js" defer></script>
         <script src="../js/project-data.js" defer></script>
         <script src="../js/project-page.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+        <!--MAP RESIZER-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js" defer></script>
+        <script src="../js/map-resize.js" defer></script>
     </head>
 
     <body data-project="verified">
         <!-- HEADER -->
         <div id="header"></div>
         
-        <div class="image-container">
-            <img id="project-image" alt="">
+        <div class="video-container">
+            <video class="heading-video" autoplay muted loop playsinline>
+                <source src="../videos/verified-bg.mp4" type="video/mp4" alt="background-project-rwby">
+            </video>
         </div>
         
         <!--PROJECT HEADER-->
@@ -38,14 +44,93 @@
 
             <div class="linebreak"></div>
 
-            <!--PROJECT DESCRIPTION-->
-            <div class="project-description">
+            <!--PROJECT INTRODUCTION-->
+            <div class="project-intro">
                 <p>
                     True Life Retreat is an annually held, two-day spiritual retreat organized by Christ's Commision Fellowship (CCF),
                     dedicated to bringing people closer together and even closer to Jesus.<br>
                     Hosted alongside the Elevate Youth organization, the 2026 theme <span class="bold pink">Verified</span>, is about the real, raw,
                     and unfiltered truth.
                 </p>
+            </div>
+
+            <div class="container">
+                <div class="image-container">
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="verified"
+                        src="../images/verified-banner-1.png"
+                        alt="Verified brand book cover">
+                </div>
+            </div>            
+            
+            <div class="gallery-grid">
+                <img class="img-border lightbox-trigger"
+                data-gallery="verified"
+                src="../images/verified-banner-2.png"
+                alt="Verfied registration poster for LED wall">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="verified"
+                src="../images/verified-banner-3.png"
+                alt="Verfied concept poster">
+            </div>
+
+            <!--VERIFIED LOGO-->
+            <div class="text-container">
+                <h3>Verfied Logo</h3>
+            </div>            
+            <div class="inner-container">              
+                <img class="img-border lightbox-trigger"
+                    data-gallery="verified-logo"
+                    src="../images/verified-logo.png"
+                    alt="Verified combination mark">
+                
+                <div class="gallery-grid">
+                    <img class="img-border lightbox-trigger"
+                    data-gallery="verified-logo"
+                    src="../images/verified-logomark.png"
+                    alt="Verified brandmark">
+
+                    <img class="img-border lightbox-trigger"
+                    data-gallery="verified-logo"
+                    src="../images/verified-logomark-alt.png"
+                    alt="Verified brandmark alternate">
+                </div>         
+            </div>
+
+            <div class="container">
+                <div class="gallery-grid">
+                    <img class="img-border lightbox-trigger"
+                    data-gallery="verified-drafts"
+                    src="../images/verified-sketch-logo.png"
+                    alt="Verified logo sketches">
+
+                    <img class="img-border lightbox-trigger"
+                    data-gallery="verified-drafts"
+                    src="../images/verified-logo-drafts.png"
+                    alt="Verified logo color drafts">
+                </div>
+            </div>
+
+            <!--VERIFIED SOCIAL MEDIA POSTS-->
+            <div class="text-container">
+                <h3>Social Media Posts</h3>
+            </div>
+            <div class="gallery-row">
+                <img class="img-border lightbox-trigger"
+                data-gallery="verified-posters"
+                src="../images/verified-slide-1.png"
+                alt="Verified registration closed post">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="verified-posters"
+                src="../images/verified-slide-2.png"
+                alt="Verified registration post">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="verified-posters"
+                src="../images/verified-slide-3.png"
+                alt="Verified registration post">
             </div>
 
             <!--PROJECT ROLE-->
@@ -60,6 +145,27 @@
                     <h2>True Life Retreat</h2>
                 </div>
             </div>
+        </div>
+
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
         </div>
 
         <!-- FOOTER -->

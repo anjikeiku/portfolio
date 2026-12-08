@@ -3,6 +3,7 @@ const tagCategories = {
     creative: [
         'creative direction',
         'brand identity',
+        'brand design',
         'illustration',
         'character design',
         'mascot design',
@@ -10,7 +11,9 @@ const tagCategories = {
         'game design',
         'print layout',
         'copywriting',
-        'video editing'
+        'video editing',
+        'sound design',
+        'graphic design'
     ],
 
     production: [
@@ -19,16 +22,19 @@ const tagCategories = {
         'social media',
         'packaging',
         'digital mockup',
-        'game'
+        'game',
+        'poster'
     ],
 
     software: [
         'illustrator',
         'photoshop',
+        'premiere pro',
         'blender',
         'autodesk',
         '3dsmax',
-        'maya'
+        'maya',
+        'unity'
     ]
 };
 
