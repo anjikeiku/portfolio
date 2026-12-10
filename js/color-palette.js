@@ -201,6 +201,11 @@ function createPalette(paletteData) {
     const palette = document.createElement("div");
     palette.className = "palette";
 
+    // Special layout for large palettes
+    if (paletteData.colors.length > 12) {
+        palette.classList.add("large-palette");
+    }
+
     paletteData.colors.forEach(color => {
 
         const colorBox = document.createElement("div");
