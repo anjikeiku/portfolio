@@ -125,9 +125,64 @@ const palettes = {
         { hex: "632a23", name: "espresso" },
         { hex: "0a0b1f", name: "ink black" }
         ]
+    },
+
+    //SLIMEKEEPING
+    'slimekeeping': {
+        title: "The Bear Bot's Guide to Slimekeeping Color Palette",
+        colors: [
+        //WHITE
+        { hex: "ffffff", name: "white" },
+        { hex: "dbdbdb", name: "alabaster grey" },
+        
+        //CREAM
+        { hex: "feffd8", name: "cream" },
+        { hex: "ffe0b0", name: "navajo white" },
+        { hex: "f7c8a2", name: "peach glow" },
+
+        //YELLOW
+        { hex: "edb350", name: "honey bronze" },
+        { hex: "f19650", name: "sandy brown" },
+        { hex: "d66d40", name: "spicy paprika" },
+
+        //PINK, RED, VIOLET
+        { hex: "a4483b", name: "reddish brown" },
+        { hex: "ff93ca", name: "pink carnation" },
+        { hex: "fd6683", name: "bubblegum pink" },
+        { hex: "fe5360", name: "hot fuschia" },
+        { hex: "a53a4a", name: "cherry rose" },
+        { hex: "491931", name: "crimson violet" },
+
+        //GREEN
+        { hex: "b0cf48", name: "yellow green" },
+        { hex: "18c478", name: "emerald" },
+        { hex: "259766", name: "shamrock" },
+
+        //BLUE
+        { hex: "70cbff", name: "sky blue" },
+        { hex: "58c6ff", name: "deep sky blue" },
+        { hex: "27beee", name: "sky surge" },
+
+        //BROWN
+        { hex: "b1997e", name: "camel" },
+        { hex: "9d7171", name: "smoky rose" },
+        { hex: "744949", name: "chocolate plum" }
+        ]
     }
 };
 
+// Detect whether a color is light or dark
+function getContrastColor(hex) {
+
+    const r = parseInt(hex.substring(0, 2), 16);
+    const g = parseInt(hex.substring(2, 4), 16);
+    const b = parseInt(hex.substring(4, 6), 16);
+
+    // Calculate perceived brightness
+    const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+
+    return brightness > 150 ? "#171717" : "#ffffff";
+}
 
 // Function to create a palette
 function createPalette(paletteData) {
@@ -159,20 +214,19 @@ function createPalette(paletteData) {
         const hexLabel = document.createElement("div");
         hexLabel.className = "color-hex";
         hexLabel.textContent = "#" + color.hex;
+        hexLabel.style.color = getContrastColor(color.hex);
 
         const nameLabel = document.createElement("div");
         nameLabel.className = "color-name";
         nameLabel.textContent = color.name;
 
+        // Automatically adjust font color
+        nameLabel.style.color = getContrastColor(color.hex);
+
         info.appendChild(hexLabel);
         info.appendChild(nameLabel);
 
         colorBox.appendChild(info);
-
-        // Copy HEX code
-        colorBox.addEventListener("click", () => {
-        navigator.clipboard.writeText("#" + color.hex);
-        });
 
         palette.appendChild(colorBox);
 

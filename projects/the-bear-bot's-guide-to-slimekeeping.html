@@ -1,25 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
     <head>
+        <!--DOCUMENT SETTINGS-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+        <!--SEO-->
         <title>The Bear Bot's Guide to Slimekeeping</title>
+        <meta
+            name="description"
+            content="Explore The Bear Bot's Guide to Slimekeeping, a creative project!"
+        >
 
-        <link href="../css/styles.css" rel="stylesheet" type="text/css">
+        <!--FAVICON-->
+        <link rel="icon" href="../images/favicon-anji.svg" type="image/svg+xml">
 
-        <!--EXTERNAL SCRIPT REFERENCE-->
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="The Bear Bot's Guide to Slimekeeping">
+        <meta property="og:description" content="Explore The Bear Bot's Guide to Slimekeeping, a creative project!">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="../images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <!--JAVASCRIPT-->
         <script src="../js/site-config.js" defer></script>
         <script src="../js/back-to-top.js" defer></script>
         <script src="../js/components.js" defer></script>
         <script src="../js/project-data.js" defer></script>
         <script src="../js/project-page.js" defer></script>
+        <script src="../js/color-palette.js" defer></script>
+        <script src="../js/lazy-loading.js" defer></script>
         <script src="../js/lightbox.js" defer></script>
 
         <!--MAP RESIZER-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js" defer></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"
+            defer
+        ></script>
         <script src="../js/map-resize.js" defer></script>
     </head>
 
@@ -29,11 +49,26 @@
         <div id="header"></div>
 
         <!--PROJECT BACKGROUND VIDEO-->
-        <div class="video-container">
-            <video class="heading-video" autoplay muted loop playsinline>
-                <source src="../videos/project-bg.mp4" type="video/mp4">
+        <section class="video-container">
+            <video
+                class="heading-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="../images/poster-slimekeeping.jpg"
+                aria-hidden="true"
+                >
+                <source src="../videos/slimekeeping-bg.mp4"
+                type="video/mp4"
+                alt="The Bear Bot's Guide to Slimekeeping video header">
             </video>
-        </div>
+
+            <a>
+                <img class="logo hover" src="../images/header-logo-slimekeeping.png" alt="The Bear Bot's Guide to Slimekeeping logo">
+            </a>
+        </section>
 
         <!--PROJECT HEADER-->
         <div class="wrapper">
@@ -53,15 +88,82 @@
             <div class="project-intro">
                 <p>
                     <span class="bold pink">The Bear-Bot's Guide to Slime-Keeping</span> is a 3D game developed in Unity about
-                    a robot bear helping a slime beekeeper round up his loose bees. For this
-                    project, I developed the art direction, 3D Models, and VFX for the game.
+                    a robot bear helping a slime beekeeper round up his loose bees.<br>
+                    For this project, I developed the art direction, 3D Models, and VFX for the game.
                 </p>
             </div>
 
         </div>
 
         <!--PROJECT CONTENT-->
-        <!--Add content here.-->
+        <section class="wrapper">
+            <div class="image-container">
+                <img src="../images/logo-slimekeeping.png">
+            </div>
+
+            <div class="gallery-column">
+                <img class="img-border lightbox-trigger"
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-1.jpg"
+                    alt="The BKP (Bee Keeper) Gun">
+
+                <img class="img-border lightbox-trigger"
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-2.jpg"
+                    alt="'Mr. Jenkins', the slime beekeeper">
+
+                <img class="img-border lightbox-trigger"
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-3.jpg"
+                    alt="Overworld entities 1">
+            </div>
+
+            <div class="container">
+                <div class="gallery-grid">
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="slimekeeping"
+                        src="../images/slimekeeping-4.jpg"
+                        alt="Overworld entities 2">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="slimekeeping"
+                        src="../images/slimekeeping-5.jpg"
+                        alt="Terrain assets (left to right): plains, pits, water planes">
+                </div>
+            </div>
+        </section>
+
+        <section class="wrapper">
+            <div class="text-container">
+                <h3>Art Style</h3>
+                <p class="text-left"><span class="bold pink">The Bear Bot's Guide to Slimekeeping</span>
+                    (lovingly called "Slimekeeping", for short) has a simple, low-poly, flat-shaded art
+                    style where most objects are made up of a solid color. Instead of using detailed textures
+                    or a new material per color, I would lay out squares of color based on a decided
+                    color palette onto a UV map, then map parts of a mesh on top of these colors. Simple!</p>
+            </div>
+
+            <div class="gallery-row">
+                <img class="img-border lightbox-trigger drop-shadow" 
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-uv-1.jpg"
+                    alt="The BKP Gun color palette">
+
+                <img class="img-border lightbox-trigger drop-shadow"
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-uv-2.jpg"
+                    alt="Tree stump color palette">
+
+                <img class="img-border lightbox-trigger drop-shadow"
+                    data-gallery="slimekeeping"
+                    src="../images/slimekeeping-uv-3.jpg"
+                    alt="Barn color palette">
+            </div>
+
+            <div  class="container">
+                <div data-palette="slimekeeping" class="drop-shadow"></div>
+            </div>
+        </section>
 
         <!--PROJECT ROLE-->
         <div class="wrapper">
@@ -71,6 +173,27 @@
                     <h2>The Bear Bot's Guide to Slimekeeping</h2>
                 </div>
             </div>
+        </div>
+
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
         </div>
 
         <!--FOOTER-->

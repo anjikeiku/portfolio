@@ -1,25 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
     <head>
+        <!--DOCUMENT SETTINGS-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+        <!--SEO-->
         <title>Running on Empty</title>
+        <meta
+            name="description"
+            content="Explore Running on Empty, a creative project!"
+        >
 
-        <link href="../css/styles.css" rel="stylesheet" type="text/css">
+        <!--FAVICON-->
+        <link rel="icon" href="../images/favicon-anji.svg" type="image/svg+xml">
 
-        <!--EXTERNAL SCRIPT REFERENCE-->
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Running on Empty">
+        <meta property="og:description" content="Explore Running on Empty, a creative project!">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="../images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <!--JAVASCRIPT-->
         <script src="../js/site-config.js" defer></script>
         <script src="../js/back-to-top.js" defer></script>
         <script src="../js/components.js" defer></script>
         <script src="../js/project-data.js" defer></script>
         <script src="../js/project-page.js" defer></script>
+        <script src="../js/lazy-loading.js" defer></script>
         <script src="../js/lightbox.js" defer></script>
 
         <!--MAP RESIZER-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js" defer></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"
+            defer
+        ></script>
         <script src="../js/map-resize.js" defer></script>
     </head>
 
@@ -36,7 +55,7 @@
         </div>
 
         <!--PROJECT HEADER-->
-        <div class="wrapper">
+        <section class="wrapper">
 
             <!-- PROJECT CONTENT -->
             <main id="project-content">
@@ -52,37 +71,86 @@
             <!--PROJECT INTRODUCTION-->
             <div class="project-intro">
                 <p>
-                    PROJECT INTRODUCTION HERE
+                    <span class="bold pink">Running on Empty</span> is a mental health workshop
+                    co-hosted by Elevate Alabang, a Christian youth organization. I worked under a 
+                    Lead Graphic Designer to produce worksheets, powerpoint slides, and a social media post for
+                    the workshop.
                 </p>
             </div>
 
             <!--PROJECT CONTENT-->
-            <div class="container">
-                <div class="text-container">
-                    <h3>Worksheet</h3>
-                    <p></p>
-                </div>
-
-                <div class="gallery-grid">
-                    <img class="img-border lightbox-trigger drop-shadow"
-                        data-gallery="worksheets"
-                        src="../images/running-on-empty-worksheet-1.jpg"
-                        alt="Running on Empty Worksheet page 1">
-
-                        <img class="img-border lightbox-trigger drop-shadow"
-                        data-gallery="worksheets"
-                        src="../images/running-on-empty-worksheet-2.jpg"
-                        alt="Running on Empty Worksheet page 2">
-                </div>
+            <div class="image-container">
+                <img class="img-border lightbox-trigger"
+                src="../images/running-on-empty.jpg"
+                alt="Running on Empty Banner">
             </div>
-            
 
-        </div>
+            <div class="inner-container">
+                <div>
+                    <h3>Social Media Post</h3>
+                    <p>The workshop was successful and was even hosted twice! To promote the relaunch of the workshop,
+                        I created a <a class="bold pink" href="https://www.facebook.com/share/p/1E7upetjWq/">social media post</a>
+                        to invite people to attend.
+                    </p>
+                </div>
+                
+                <div class="image-container">
+                    <img class="img-border lightbox-trigger"
+                    src="../images/running-empty-post.jpg"
+                    alt="Running on Empty social media post">
+                </div>
+            </div>      
 
-        
+            <div class="text-container">
+                <h3>Powerpoint Template</h3>
+            </div>
+
+            <div class="gallery-row">
+                <img class="img-border lightbox-trigger"
+                data-gallery="powerpoint-slides"
+                src="../images/running-on-empty-slide-1.jpg"
+                alt="'Running on Empty' Powerpoint Template Slide 1">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="powerpoint-slides"
+                src="../images/running-on-empty-slide-2.jpg"
+                alt="'Running on Empty' Powerpoint Template Slide 2">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="powerpoint-slides"
+                src="../images/running-on-empty-slide-3.jpg"
+                alt="'Running on Empty' Powerpoint Template Slide 3">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="powerpoint-slides"
+                src="../images/running-on-empty-slide-4.jpg"
+                alt="'Running on Empty' Powerpoint Template Slide 4">
+
+                <img class="img-border lightbox-trigger"
+                data-gallery="powerpoint-slides"
+                src="../images/running-on-empty-slide-5.jpg"
+                alt="'Running on Empty' Powerpoint Template Slide 5">
+            </div>
+
+            <div class="text-container">
+                <h3>Worksheet</h3>
+            </div>
+
+            <div class="gallery-grid">
+                <img class="img-border lightbox-trigger drop-shadow"
+                    data-gallery="worksheets"
+                    src="../images/running-on-empty-worksheet-1.jpg"
+                    alt="Running on Empty Worksheet page 1">
+
+                <img class="img-border lightbox-trigger drop-shadow"
+                    data-gallery="worksheets"
+                    src="../images/running-on-empty-worksheet-2.jpg"
+                    alt="Running on Empty Worksheet page 2">
+            </div>      
+        </section>       
 
         <!--PROJECT ROLE-->
-        <div class="wrapper">
+        <section class="wrapper">
             <div id="project-role" class="container">
                 <div>
                     <p>Project</p>
@@ -99,7 +167,7 @@
                     <h2>Elevate Alabang</h2>
                 </div>
             </div>
-        </div>
+        </section>
 
         <!-- LIGHTBOX -->
         <div id="lightbox" class="lightbox">

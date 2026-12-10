@@ -1,34 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-    
+
     <head>
+        <!--DOCUMENT SETTINGS-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <!--EXTERNAL SCRIPT REFERENCE-->
-        <link href="css/styles.css" rel="stylesheet" type="text/css">
+        <!--SEO-->
+        <title>Home</title>
+        <meta name="description" content="Explore Anji's portfolio! Featuring graphic design,
+            illustration, and 3D projects.">
+
+        <!--FAVICON-->
+        <link rel="icon" href="images/favicon-anji.svg" type="image/svg+xml">
+
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Anji | Creative Portfolio">
+        <meta property="og:description" content="Explore my design, illustration, and 3D projects.">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="css/styles.css">
+
+        <!--JAVASCRIPT-->
         <script src="js/site-config.js" defer></script>
         <script src="js/back-to-top.js" defer></script>
         <script src="js/components.js" defer></script>
         <script src="js/project-search.js" defer></script>
-        
-        <title>Works</title>
-        <meta charset="utf-8">
+        <script src="js/lazy-loading.js" defer></script>
     </head>
    
     <body class="body-pink">    
         <!--HEADER-->
-        <div id="header"></div>        
+        <header id="header"></header>        
       
         <div class="drop-shadow">
             <div class="scalloped-bottom-border">
                 <div class="scalloped-bottom">
                     <div class="video-container">
-                        <video class="heading-video" autoplay muted loop playsinline>
-                            <source
-                                src="videos/scrolling-diamond-checker.mp4"
-                                type="video/mp4"
-                            >
+                        <video
+                            class="background-video"
+                            autoplay
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata"
+                            poster="images/poster-yellow-diamond-check.webp"
+                            aria-hidden="true">
+                            <source src="videos/scrolling-diamond-checker.mp4" type="video/mp4">
                         </video>
                     </div>
                 </div>

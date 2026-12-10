@@ -2,34 +2,64 @@
 <html lang="en">
 
     <head>
+        <!--DOCUMENT SETTINGS-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Desserts</title>
+        <!--SEO-->
+        <title>Sweets!</title>
+        <meta
+            name="description"
+            content="Explore Kayamidad, a creative project by Anji featuring design and visual storytelling."
+        >
 
-        <link href="../css/styles.css" rel="stylesheet" type="text/css">
+        <!--FAVICON-->
+        <link rel="icon" href="../images/favicon-anji.svg" type="image/svg+xml">
 
-        <!--EXTERNAL SCRIPT REFERENCE-->
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Sweets!">
+        <meta property="og:description" content="Explore Sweets!, a creative project!">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="../images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <!--JAVASCRIPT-->
         <script src="../js/site-config.js" defer></script>
         <script src="../js/back-to-top.js" defer></script>
         <script src="../js/components.js" defer></script>
         <script src="../js/project-data.js" defer></script>
         <script src="../js/project-page.js" defer></script>
+        <script src="../js/lazy-loading.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+
+        <!--MAP RESIZER-->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"
+            defer
+        ></script>
+        <script src="../js/map-resize.js" defer></script>
     </head>
 
-    <body data-project="sweets">
-        <!-- HEADER -->
+    <body data-project="sweets!">
+
+        <!--HEADER-->
         <div id="header"></div>
-        
-        <div class="image-container">
-            <img id="project-image" alt="sweets">
-        </div>
-        
+
+        <!--PROJECT BACKGROUND VIDEO-->
+        <section class="video-container">
+            <video class="heading-video" autoplay muted loop playsinline>
+                <source src="../videos/project-bg.mp4" type="video/mp4">
+            </video>
+        </section>
+
         <!--PROJECT HEADER-->
         <div class="wrapper">
+
             <!-- PROJECT CONTENT -->
             <main id="project-content">
-                <div class="container">                   
+                <div class="container">
                     <h1 id="project-name"></h1>
 
                     <div id="project-tags"></div>
@@ -38,36 +68,60 @@
 
             <div class="linebreak"></div>
 
-            <!--PROJECT DESCRIPTION-->
-            <div class="project-description">
+            <!--PROJECT INTRODUCTION-->
+            <div class="project-intro">
                 <p>
-                    "Sweets!" is an ongoing, multiplatform series of shorts where I work with my followers to create unique,
-                    non-photorealistic, and Japanese anime-inspired scenes in Blender.
+                    PROJECT INTRODUCTION HERE
                 </p>
             </div>
 
-            <div class="project-gallery shorts-video">
-                <iframe
-                    src="https://www.youtube.com/embed/2iE_KECS7TM?autoplay=1&mute=1&controls=0&playsinline=1&loop=1&playlist=2iE_KECS7TM"
-                    title="YouTube Shorts"
-                    allow="autoplay;
-                    encrypted-media;
-                    picture-in-picture"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
-            </div>
+        </div>
 
-            <!--PROJECT ROLE-->
+        <!--PROJECT CONTENT-->
+        <!--Add content here.-->
+
+        <!--PROJECT ROLE-->
+        <div class="wrapper">
             <div id="project-role" class="container">
                 <div>
                     <p>Project</p>
-                    <h2>Sweets!</h2>
+                    <h2>Project Title</h2>
+                </div>
+
+                <div>
+                    <p>Role</p>
+                    <h2>N/A</h2>
+                </div>
+
+                <div>
+                    <p>Project Partner</p>
+                    <h2>N/A</h2>
                 </div>
             </div>
         </div>
 
-        <!-- FOOTER -->
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
+        </div>
+
+        <!--FOOTER-->
         <div id="footer"></div>
 
     </body>

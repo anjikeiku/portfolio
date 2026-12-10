@@ -1,93 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
-    
+
     <head>
+        <!--DOCUMENT SETTINGS-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <!--EXTERNAL SCRIPT REFERENCE-->
-        <link href="css/styles.css" rel="stylesheet" type="text/css">
+        <!--SEO-->
+        <title>Home</title>
+        <meta name="description" content="Explore Anji's portfolio! Featuring graphic design,
+            illustration, and 3D projects.">
+
+        <!--FAVICON-->
+        <link rel="icon" href="images/favicon-anji.svg" type="image/svg+xml">
+
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Anji | Creative Portfolio">
+        <meta property="og:description" content="Explore my design, illustration, and 3D projects.">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="css/styles.css">
+
+        <!--JAVASCRIPT-->
         <script src="js/site-config.js" defer></script>
         <script src="js/back-to-top.js" defer></script>
         <script src="js/components.js" defer></script>
         <script src="js/project-search.js" defer></script>
-        <script src="js/scroll-markers.js" defer></script>
-        
-        <title>Home</title> 
-        <meta charset="utf-8">
+        <script src="js/lazy-loading.js" defer></script>
     </head>
-   
-    <body class="body-pink">      
-        <!--HEADER-->
-        <div id="header"></div>           
-        
-        <!--CHANGE SOURCE FOR NEW VIDEO-->
-        <div class="home-video-container">
-            <video class="background-video" autoplay muted loop playsinline>
-                <source src="videos/demo-reel.mp4" type="video/mp4">
-            </video>
 
-            <div class="video-controls">
-                <a 
-                    title="Check out the 2025 Demo Reel on YouTube!"
-                    class="video-youtube-link"
-                    href="https://youtu.be/b_jfp6dj1tg"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    alt="Youtube Button">
-                    <span class="icon-youtube"></span>
-                </a>
-            </div>
-        </div>
-        
-        <div class="drop-shadow">
-            <div class="scalloped-bottom scallop-white">
-                <h1>Beeeee not afraid!</h1>     
+    <body class="body-pink">
+
+        <!--HEADER-->
+        <header id="header"></header>
+
+        <main>
+            <!--HERO / DEMO REEL-->
+            <section class="home-video-container" aria-label="Portfolio demo reel">
+
+                <video
+                    class="background-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="images/poster-demo-reel.webp"
+                    aria-hidden="true"
+                >
+                    <source src="videos/demo-reel.mp4" type="video/mp4">
+                </video>
+
+                <!--VIDEO LINK-->
+                <div class="video-controls">
+                    <a
+                        class="video-youtube-link"
+                        href="https://youtu.be/b_jfp6dj1tg"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Watch the 2025 demo reel on YouTube"
+                    >
+                        <span class="icon-youtube" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </section>
+
+            <!--INTRODUCTION / SEARCH-->
+            <section class="drop-shadow">
+
+                <div class="scalloped-bottom scallop-white">
+
+                    <!--INTRODUCTION-->
+                    <h1>Beeeee not afraid!</h1>
+
+                    <!--SPECIALTIES-->
                     <h3 class="specialty">
                         <ul>
-                            <li class="skill-filter" data-search="design">design</li>
-                            <li class="skill-filter" data-search="illustration">illustration</li>
-                            <li class="skill-filter" data-search="3d">3D</li>
+                            <li class="skill-filter" data-search="design">
+                                design
+                            </li>
+                            <li class="skill-filter" data-search="illustration">
+                                illustration
+                            </li>
+                            <li class="skill-filter" data-search="3d">
+                                3D
+                            </li>
                         </ul>
                     </h3>
+                    
+                    <!--PROJECT SEARCH-->
+                    <div class="search-box">
 
-                <!--SEARCH BAR-->
-                <div class="search-box">
-                    <div>
-                        <h3 class="text-center">Looking for a specific project?</h3>
-                    </div>
+                        <form id="project-search" role="search">
+                            <h3
+                                for="input-box" class="text-center">
+                                Looking for a specific project?
+                        </h3>
 
-                    <div class="row">
-                        <form onsubmit="return false;">
-                            <input
-                                type="text"
-                                id="input-box"
-                                placeholder="Type here..."
-                                autocomplete="off"
-                            >
+                            <div class="row">
+                                <input
+                                    type="search"
+                                    id="input-box"
+                                    name="project-search"
+                                    placeholder="Search projects..."
+                                    autocomplete="off"
+                                >
+                            </div>
                         </form>
+
+                        <!--SEARCH FEEDBACK-->
+                        <p id="search-status" aria-live="polite"
+                        ></p>
                     </div>
                 </div>
-            </div>
-        </div>        
+            </section>
 
-        <div class="wrapper">
-            <!-- PROJECT GRID -->
-            <div class="project-grid" id="project-grid">
-            </div>
+            <!--PROJECT COLLECTION-->
+            <section class="wrapper" aria-label="Featured projects">
 
-            <p id="no-results" style="display: none;" class="bold italic">
-                No Projects Found
-            </p>
-        
-            <button class="button-pink">
-                <a href="works.html">
-                    <p>Other Works!</p>
-                </a>
-            </button>
-        </div>
-        
+                <!--PROJECT GRID-->
+                <div class="project-grid" id="project-grid">
+                </div>
+
+                <!--NO SEARCH RESULTS-->
+                <p id="no-results" class="bold italic" hidden>
+                    No projects found.
+                </p>
+
+                <!--OTHER WORKS-->
+                <button class="button-pink">
+                    <a href="works.html" class="button-pink">
+                        <p>Other Works!</p>
+                    </a>
+                </button>
+            </section>
+        </main>
+
         <!--FOOTER-->
-        <div id="footer"></div>
+        <footer id="footer"></footer>
+
     </body>
 </html>

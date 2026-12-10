@@ -1400,9 +1400,12 @@ button a{
     opacity: 0;
 
     font-family: 'Quicksand';
+    font-weight: bold;
     text-align: center;
-    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
-    transition: opacity 0.25s ease;
+    text-shadow: var(--drop-shadow);
+
+    white-space: nowrap;
+    transition: opacity 0.15s ease;
 }
 
 .color:hover .color-info {
@@ -1419,6 +1422,45 @@ button a{
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+
+    .palette {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        height: auto;
+        overflow: hidden;
+        border-radius: 15px;
+    }
+
+    .color {
+        min-width: 0;
+        min-height: 85px;
+        padding: 8px 2px;
+        flex: unset;
+    }
+
+    .color:hover {
+        flex: unset;
+    }
+
+    .color-info {
+        opacity: 1;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-shadow: none;
+    }
+
+    .color-hex {
+        font-size: 10px;
+    }
+
+    .color-name {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+
 }
 
 /*GALLERY TYPES*/
@@ -2053,7 +2095,7 @@ button a{
     }
 
     .img-border {
-        border-radius: 10px;
+        border-radius: 15px;
     }
 
     /*HEADER NAVIGATION*/
