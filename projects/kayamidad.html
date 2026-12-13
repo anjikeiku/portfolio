@@ -33,6 +33,7 @@
         <script src="../js/project-page.js" defer></script>
         <script src="../js/lazy-loading.js" defer></script>
         <script src="../js/lightbox.js" defer></script>
+        <script src="../js/image-wiggle.js" defer></script>
 
         <!--MAP RESIZER-->
         <script
@@ -44,9 +45,9 @@
 
     <body data-project="kayamidad">
         <!--HEADER-->
-        <div id="header"></div>        
+        <header id="header"></header>        
       
-        <section class="video-container">
+        <div class="video-container">
             <video
                 class="heading-video"
                 autoplay
@@ -58,106 +59,117 @@
                 aria-hidden="true"
                 >
                 <source src="../videos/kayamidad-bg.mp4"
-                type="video/mp4"
-                alt="background-kayamidad">
+                type="video/mp4">
             </video>
 
             <a href="https://www.youtube.com/@Kayamidad">
                 <img class="logo hover" src="../images/logo-kayamidad.png" alt="kayamidad logo">
             </a>
-        </section>
+        </div>
         
         <!--PROJECT HEADER-->
-        <section class="wrapper">
+        <main class="wrapper">
 
             <!-- PROJECT CONTENT -->
-            <main id="project-content">
+            <section id="project-content">
                 <div class="container">                   
                     <h1 id="project-name"></h1>
 
                     <div id="project-tags"></div>
                 </div>
-            </main>
+            </section>
 
             <div class="linebreak"></div>
 
             <!--PROJECT INTRODUCTION-->
-            <div class="project-intro">
+            <section class="project-intro">
                 <p>
                     <a class="pink" href="https://www.youtube.com/@Kayamidad"><span class="bold">Kayamidad</span></a> is a student-run thesis project designed to make disaster preparedness fun, accessible, and engaging
                     for gradeschool teachers and students.<br>
                     I established the brand direction and core visual identity while working collaboratively to produce the educational print materials for the mixed media kit, including the
                     <span class="bold">Bidasaster!</span> card game, booklet, and guide pamphlet.
                 </p>
-            </div>
+            </section>
 
             <!--PROJECT-->
             <!--KIT-->
-            <h3 id="section" class="text-center">
-                Select an object to visit its section!
-            </h3>
-            
-            <img
-                id="kit-image"
-                class="img-border"
-                src="../images/kayamidad-kit.png"
-                usemap="#kayamidad-kit"
-                alt="Kayamidad Kit"
-                style="width: 100%; height: auto;"
-            >
-
-            <map name="kayamidad-kit">
-                <!-- KIT -->
-                <area
-                    shape="rect"
-                    coords="1228, 162, 2631, 1032"
+            <section aria-labelledby="kit-navigation-heading">
+                <h2 id="section" class="text-center quicksand">
+                    Select an object to visit its section!
+                </h2>
+                
+                <img
+                    id="kit-image"
+                    class="img-border"
+                    src="../images/kayamidad-kit.png"
+                    usemap="#kayamidad-kit"
                     alt="Kayamidad Kit"
-                    title="Kayamidad Kit"
-                    href="#kit"
+                    style="width: 100%; height: auto;"
                 >
 
-                <!-- BROCHURE -->
-                <area
-                    shape="rect"
-                    coords="283, 605, 1223, 1087"
-                    alt="Kayamidad Guide Pamphlet"
-                    title="Kayamidad Guide Pamphlet"
-                    href="#brochure"
-                >
+                <map name="kayamidad-kit">
+                    <!-- KIT -->
+                    <area
+                        shape="rect"
+                        coords="1228, 162, 2631, 1032"
+                        alt="Kayamidad Kit"
+                        title="Kayamidad Kit"
+                        href="#kit"
+                    >
 
-                <!-- HANDBOOK -->
-                <area
-                    shape="rect"
-                    coords="115, 1387, 2208, 1864"
-                    alt="Kayamidad Handbook"
-                    title="Kayamidad Handbook"
-                    href="#handbook"
-                >
+                    <!-- BROCHURE -->
+                    <area
+                        shape="rect"
+                        coords="283, 605, 1223, 1087"
+                        alt="Kayamidad Guide Pamphlet"
+                        title="Kayamidad Guide Pamphlet"
+                        href="#brochure"
+                    >
 
-                <!-- CARD GAME -->
-                <area
-                    shape="rect"
-                    coords="2572, 560, 3685, 1977"
-                    alt="Bidasaster! Card Game"
-                    title="Bidasaster Card Game"
-                    href="#cardgame"
-                >
-            </map>
+                    <!-- HANDBOOK -->
+                    <area
+                        shape="rect"
+                        coords="115, 1387, 2208, 1864"
+                        alt="Kayamidad Handbook"
+                        title="Kayamidad Handbook"
+                        href="#handbook"
+                    >
 
-            <div id="kit" class="inner-container">
+                    <!-- CARD GAME -->
+                    <area
+                        shape="rect"
+                        coords="2572, 560, 3685, 1977"
+                        alt="Bidasaster! Card Game"
+                        title="Bidasaster Card Game"
+                        href="#cardgame"
+                    >
+                </map>
+            </section>
+
+            <section id="kit" class="inner-container">
                 <div>
-                    <h3>Kuya Kiko</h3>
+                    <h3 class="quicksand">Kuya Kiko</h3>
                     <p>
                         This is <span class="bold">Kuya Kiko!</span> Our Kayamidad mascot with a "Kaya natin yan!" attitude.<br>
                         He plays the 'kuya' role as someone who students and guardians can connect with, guiding them through the activities, games, and lessons.
                     </p>
                 </div>
                 
-                <div class="image-container">
-                    <img class="img-border hover drop-shadow" src="../images/kayamidad-better-together.png">
-                    <img class="img-border hover drop-shadow" src="../images/kayamidad-stay-hydrated.png">
+                <div class="image-container image-wiggle">
+                    <img
+                        class="img-border hover drop-shadow"
+                        src="../images/kayamidad-better-together.png"
+                        alt="Better Together action card illustration. Kuya Kiko is confidently leading his grandmother and little sister
+                        away from danger."
+                    >
+
+                    <img
+                        class="img-border hover drop-shadow"
+                        src="../images/kayamidad-stay-hydrated.png"
+                        alt="Stay Hydrated action card illustration. Kuya Kiko is drinking from a plastic water bottle."
+                    >
                 </div>
-            </div>
+            </section>
 
             <!--PAMPHLET-->
             <div id="brochure" class="gallery-grid">
@@ -183,9 +195,9 @@
             </div>
 
             <!--GUIDEBOOK-->
-            <div id="handbook" class="inner-container">
+            <section id="handbook" class="inner-container">
                 <div>
-                    <h3>
+                    <h3 class="quicksand">
                         Disaster Preparedness Handbook
                     </h3>
 
@@ -194,10 +206,8 @@
                     </p>
                 </div>
                 
-                <div class="image-container">
-                    <img class="img-border lightbox-trigger" src="../images/kayamidad_guidebook.jpeg" alt="Kayamidad Guidebook Cover">
-                </div>
-            </div>
+                <img class="img-border lightbox-trigger" src="../images/kayamidad_guidebook.jpeg" alt="Kayamidad Guidebook Cover">
+            </section>
                 
             <!--PAGES-->
             <div class="gallery-row">
@@ -248,15 +258,15 @@
             </div>
 
             <!--CARD GAME-->
-            <div id="cardgame" class="text-container">
-                <h3 class="text-left">
+            <section id="cardgame" class="text-container">
+                <h3 class="text-left quicksand">
                     Bidasaster! Card Game
                 </h3>
                 <p class="text-left">
                     The complementary hands-on card game component of the project is the <span class="bold">Bidasaster!</span> relay-card game. Including more than 30+ illustrated cards, students must rely on their
                     teammates to combine their disaster preparedness know-how from the guidebook! 
                 </p>
-            </div>
+            </section>
 
             <div class="container">
                 <div class="image-container">
@@ -276,12 +286,12 @@
                 <img class="img-border lightbox-trigger"
                     data-gallery="kayamidad cards"
                     src="../images/bidasaster-card-render-2.png"
-                    alt="Kayamidad pamphlet front 2">
+                    alt="Kayamidad cards 2">
             </div>
 
             <!--LOGOS + BRAND GUIDELINES-->
-            <div class="text-container">
-                <h3 class="text-left">
+            <section class="text-container">
+                <h3 class="text-left quicksand">
                     Brand Guidelines
                 </h3>
                 <p class="text-left">
@@ -291,7 +301,7 @@
                 <p class="text-left">
                     So we prioritized <span class="bold">clarity</span>! Simpler language, illustrations over words, and color themes to guide the students.
                 </p>    
-            </div>
+            </section>
              
             
             <div class="gallery-grid">
@@ -349,24 +359,29 @@
             </div>
                     
             <!--PROJECT ROLE-->
-            <div id="project-role" class="container">
+            <section id="project-role" class="container">
                 <div>
-                    <p>Role</p>
-                    <h2>Creative Lead</h2>
+                    <h3>Role</h3>
+                    <p class="matemasie">Creative Lead</p>
                 </div>
 
                 <div>
-                    <p>Project Partner</p>
-                    <h2>Buli Elementary School</h2>
+                    <h3>Project Partner</h3>
+                    <p class="matemasie">Buli Elementary School</p>
                 </div>
-            </div>
-        </section>
-    </div>
+            </section>
+        </main>
 
         <!-- LIGHTBOX -->
         <div id="lightbox" class="lightbox">
-            <span class="lightbox-close">&times;</span>
-
+            <button
+                type="button"
+                class="lightbox-close"
+                aria-label="Close image viewer"
+            >
+                &times;
+            </button>
+            
             <button class="lightbox-prev left-button" aria-label="Previous image">
                 <span class="arrow-left-mask">
                     <span class="arrow-left"></span>
@@ -385,7 +400,7 @@
         </div>
 
         <!-- FOOTER -->
-        <div id="footer"></div>
+        <footer id="footer"></footer>
 
     </body>
 </html>

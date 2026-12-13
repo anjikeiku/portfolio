@@ -13,7 +13,9 @@ const tagCategories = {
         'copywriting',
         'video editing',
         'sound design',
-        'graphic design'
+        'graphic design',
+        'environment design',
+        '3d modeling'
     ],
 
     production: [
@@ -23,7 +25,9 @@ const tagCategories = {
         'packaging',
         'digital mockup',
         'game',
-        'poster'
+        'poster',
+        'environment',
+        'animation'
     ],
 
     software: [

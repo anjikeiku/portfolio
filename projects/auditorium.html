@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <!--DOCUMENT SETTINGS-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--SEO-->
+        <title>Violet Diner</title>
+        <meta
+            name="description"
+            content="Explore Violet Diner, a creative project!"
+        >
+
+        <!--FAVICON-->
+        <link rel="icon" href="../images/favicon-anji.svg" type="image/svg+xml">
+
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Violet Diner">
+        <meta property="og:description" content="Explore Violet Diner, a creative project!">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="../images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <!--JAVASCRIPT-->
+        <script src="../js/site-config.js" defer></script>
+        <script src="../js/back-to-top.js" defer></script>
+        <script src="../js/components.js" defer></script>
+        <script src="../js/project-data.js" defer></script>
+        <script src="../js/project-page.js" defer></script>
+        <script src="../js/lazy-loading.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+
+        <!--MAP RESIZER-->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"
+            defer
+        ></script>
+        <script src="../js/map-resize.js" defer></script>
+    </head>
+
+    <body data-project="violet-diner">
+
+        <!--HEADER-->
+        <div id="header"></div>
+
+        <!--PROJECT BACKGROUND VIDEO-->
+        <div class="video-container">
+            <video
+                class="heading-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="../images/violet-diner-project-image.webp"
+                aria-hidden="true"
+                >
+                <source src="../videos/violet-diner-project-video.mp4"
+                type="video/mp4">
+            </video>
+        </div>
+
+        <main class="wrapper">
+            <!--PROJECT HEADER-->
+            <section>
+
+                <!-- PROJECT CONTENT -->
+                <div id="project-content">
+                    <div class="container">
+                        <h1 id="project-name"></h1>
+
+                        <div id="project-tags"></div>
+                    </div>
+                </div>
+
+                <div class="linebreak"></div>
+
+                <!--PROJECT INTRODUCTION-->
+                <div class="project-intro">
+                    <p>
+                        <span class="pink bold">Violet Diner</span> is an anime-inspired, stylized 3d environment modeled
+                        after classic, American 90s-diners. It is the primary environment set piece for the short
+                        2d-animated film "Violet".
+                    </p>
+                </div>
+            </section>
+
+            <!--PROJECT CONTENT-->
+            <section>
+                <div class="image-container">
+                    <video class="heading-video img-border"
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata"
+                        poster="../images/violet-diner-project-image.webp"
+                        aria-hidden="true"
+                        >
+                        <source src="../videos/violet-diner-project-video.mp4"
+                        type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="gallery-grid">
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="violet-diner"
+                        src="../images/violet-diner-1.jpg"
+                        alt="Violet Diner overhead wide shot">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="violet-diner"
+                        src="../images/violet-diner-2.jpg"
+                        alt="Violet Diner jukebox wide shot">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="violet-diner"
+                        src="../images/violet-diner-3.jpg"
+                        alt="Violet Diner POV walking shot">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="violet-diner"
+                        src="../images/violet-diner-4.jpg"
+                        alt="Violet Diner POV sitting shot">
+                </div>
+
+            </section>
+
+            <!--PROJECT ROLE-->
+            <section>
+                <div id="project-role" class="container">
+                    <div>
+                        <p>Project</p>
+                        <h2 class="matemasie">Violet Diner</h2>
+                    </div>
+
+                    <div>
+                        <p>Role</p>
+                        <h2 class="matemasie">Designer, Animator</h2>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+        
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
+        </div>
+
+        <!--FOOTER-->
+        <div id="footer"></div>
+
+    </body>
+</html>

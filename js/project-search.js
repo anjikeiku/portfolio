@@ -4,7 +4,8 @@ const keywordAliases = {
         'photoshop',
         'illustrator',
         'after effects',
-        'premiere pro'
+        'premiere pro',
+        'animate'
     ],
 
     'premiere pro': [
@@ -40,6 +41,12 @@ const keywordAliases = {
         'autodesk',
         '3dsmax',
         'maya'
+    ],
+
+    animation: [
+        'animate',
+        'after effects',
+        'animate'
     ]
 };
 
