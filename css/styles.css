@@ -1047,10 +1047,6 @@ header nav ul li a:hover:not(.active) {
 }
 
 /*FOOTER*/
-#footer {
-    min-height: 300px;
-}
-
 footer div{
     display: flex;
     flex-direction: column;

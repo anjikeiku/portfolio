@@ -1,12 +1,16 @@
-//HEADER
-fetch(sitePath('header.html'))
-    .then(response => {
+
+// HEADER
+async function loadHeader() {
+
+    try {
+
+        const response = await fetch(sitePath('header.html'));
+
         if (!response.ok) {
             throw new Error('Could not load header.html');
         }
-        return response.text();
-    })
-    .then(data => {
+
+        const data = await response.text();
 
         const headerContainer = document.getElementById('header');
 
@@ -29,19 +33,26 @@ fetch(sitePath('header.html'))
         script.src = sitePath('js/header-scroll.js');
         document.body.appendChild(script);
 
-    })
-    .catch(error => console.error('Header error:', error));
+    } catch (error) {
 
+        console.error('Header error:', error);
 
-//FOOTER
-fetch(sitePath('footer.html'))
-    .then(response => {
+    }
+
+}
+
+// FOOTER
+async function loadFooter() {
+
+    try {
+
+        const response = await fetch(sitePath('footer.html'));
+
         if (!response.ok) {
             throw new Error('Could not load footer.html');
         }
-        return response.text();
-    })
-    .then(data => {
+
+        const data = await response.text();
 
         const footerContainer = document.getElementById('footer');
 
@@ -64,5 +75,14 @@ fetch(sitePath('footer.html'))
             initBackToTop();
         }
 
-    })
-    .catch(error => console.error('Footer error:', error));
+    } catch (error) {
+
+        console.error('Footer error:', error);
+
+    }
+
+}
+
+// INITIALIZE COMPONENTS
+loadHeader();
+loadFooter();

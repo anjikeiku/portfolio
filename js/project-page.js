@@ -1,51 +1,69 @@
+
 document.addEventListener('DOMContentLoaded', async function () {
 
     const projectId = document.body.dataset.project;
 
-    const project = await getProjectData(projectId);
+    try {
 
-    if (!project) return;
+        const project = await getProjectData(projectId);
 
-    document.getElementById('project-name').innerText =
-        project.name;
+        if (!project) return;
 
-    const image = document.getElementById('project-image');
+        // PROJECT NAME
+        const projectName = document.getElementById('project-name');
 
-    if (image){
-        image.src = sitePath(project.image);
-        image.alt = project.name;
+        projectName.textContent = project.name;
+
+        // PROJECT IMAGE
+        const image = document.getElementById('project-image');
+
+        if (image) {
+            image.src = sitePath(project.image);
+            image.alt = project.name;
+        }
+
+        // PROJECT TAGS
+        const tagContainer = document.getElementById('project-tags');
+
+        if (tagContainer) {
+
+            tagContainer.replaceChildren();
+
+            Object.entries(project.groupedTags).forEach(
+                function ([category, tags]) {
+
+                    const group = document.createElement('div');
+                    group.classList.add('tag-group');
+
+                    const heading = document.createElement('h4');
+                    heading.textContent = category;
+
+                    const list = document.createElement('ul');
+
+                    tags.forEach(function (tag) {
+
+                        const li = document.createElement('li');
+
+                        li.textContent = tag;
+
+                        list.appendChild(li);
+
+                    });
+
+                    group.appendChild(heading);
+                    group.appendChild(list);
+
+                    tagContainer.appendChild(group);
+
+                }
+            );
+
+        }
+
+    } catch (error) {
+
+        console.error('Project loading error:', error);
+
     }
-
-    //DISPLAY CATEGORIZED TAGS
-    const tagContainer = document.getElementById('project-tags');
-
-    tagContainer.innerHTML = '';
-
-    Object.entries(project.groupedTags).forEach(function ([category, tags]) {
-
-        const group = document.createElement('div');
-        group.classList.add('tag-group');
-
-        const heading = document.createElement('h4');
-        heading.innerText = category;
-
-        const list = document.createElement('ul');
-
-        tags.forEach(function (tag) {
-
-            const li = document.createElement('li');
-
-            li.innerText = tag;
-
-            list.appendChild(li);
-
-        });
-
-        group.appendChild(heading);
-        group.appendChild(list);
-
-        tagContainer.appendChild(group);
-
-    });
 
 });
