@@ -42,11 +42,6 @@ body {
     text-align: center;
 }
 
-html, body {
-    max-width: 100%;
-    overflow-x: hidden;
-}
-
 .body-pink {
     background: url(../images/background-pink-plaid.svg);
     background-size: 500px;
@@ -137,9 +132,8 @@ map area {
     gap: 20px;
     align-items: center;
 
-    margin: 50px 20px;
-
-    width: 100%;
+    margin: 50px 0;
+    width: auto;
     min-width: 0;
 }
 
