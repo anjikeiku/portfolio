@@ -1,4 +1,3 @@
-
 // HEADER
 async function loadHeader() {
 

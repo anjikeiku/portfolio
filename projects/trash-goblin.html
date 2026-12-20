@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <!--DOCUMENT SETTINGS-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--SEO-->
+        <title>Trash Goblin</title>
+        <meta
+            name="description"
+            content="Explore Trash Goblin, a creative project!"
+        >
+
+        <!--FAVICON-->
+        <link rel="icon" href="../images/favicon-anji.svg" type="image/svg+xml">
+
+        <!--OPEN GRAPH / SOCIAL SHARING-->
+        <meta property="og:title" content="Trash Goblin">
+        <meta property="og:description" content="Explore Trash Goblin, a creative project!">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="../images/social-preview.jpg">
+
+        <!--STYLESHEET-->
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <!--JAVASCRIPT-->
+        <script src="../js/site-config.js" defer></script>
+        <script src="../js/project-data.js" defer></script>
+        <script src="../js/project-page.js" defer></script>
+        <script src="../js/lazy-loading.js" defer></script>
+        <script src="../js/back-to-top.js" defer></script>
+        <script src="../js/components.js" defer></script>
+        <script src="../js/lightbox.js" defer></script>
+        <script src="../js/trashbin.js" defer></script>
+
+        <!--MAP RESIZER-->
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"
+            defer
+        ></script>
+        <script src="../js/map-resize.js" defer></script>
+    </head>
+
+    <body data-project="trash-goblin">
+
+        <!--HEADER-->
+        <div id="header"></div>
+
+        <!--PROJECT BACKGROUND VIDEO-->
+        <div class="video-container">
+            <video class="heading-video" autoplay muted loop playsinline>
+                <source src="../videos/project-bg.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <main class="wrapper">
+            <!--PROJECT HEADER-->
+            <section>
+
+                <!-- PROJECT CONTENT -->
+                <div id="project-content">
+                    <div class="container">
+                        <h1 id="project-name"></h1>
+
+                        <div id="project-tags"></div>
+                    </div>
+                </div>
+
+                <div class="linebreak"></div>
+
+                <!--PROJECT INTRODUCTION-->
+                <div class="project-intro">
+                    <p>
+                        <span class="bold pink">Trash Goblin</span> is an educational, easy-to-play, 2d pixel-art browser game
+                        about a goblin girl who learns how to sort the trash on a beach. I developed and created all
+                        art assets for the game for a 3-week game jam in PlayCanvas.
+                    </p>
+                </div>
+            </section>
+
+            <!--PROJECT CONTENT-->
+            <!--Add content here.-->
+            <section>
+                <div class="gallery-row">
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="kayamidad"
+                        src="../images/trash-goblin-1.png"
+                        alt="Kayamidad pamphlet front 1">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="kayamidad"
+                        src="../images/trash-goblin-2.png"
+                        alt="Kayamidad pamphlet front 1">
+
+                    <img class="img-border lightbox-trigger"
+                        data-gallery="kayamidad"
+                        src="../images/trash-goblin-3.png"
+                        alt="Kayamidad pamphlet front 1">
+                </div>
+            </section>
+
+            <!--GAMEPLAY-->
+            <div class="container">
+                <iframe class="embed-youtube-video img-border"
+                src="https://www.youtube.com/embed/-Itf0KanZCU?si=zVFVyDOTjuSOHT_T"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media; 
+                gyroscope; 
+                picture-in-picture; 
+                web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+
+            <!--ARTWORK-->
+            <h2 class="quicksand text-left">Game Artwork</h2>   
+            <section class="container bg-sand img-border">
+
+                <div class="gallery-flex">
+                    <div class="trashbin">
+                        <img
+                            id="trashbin-green"
+                            src="../images/trashbin-green-closed.png"
+                            alt="Green 'Biodegradeable Waste' trashbin"
+                        >
+                    </div>                    
+                    <div class="trashbin">
+                        <img
+                            id="trashbin-blue"
+                            src="../images/trashbin-blue-closed.png"
+                            alt="Blue 'Recyclable Waste' trashbin"
+                        >
+                    </div>
+                    <div class="trashbin">
+                        <img
+                            id="trashbin-red"
+                            src="../images/trashbin-red-closed.png"
+                            alt="Red 'Hazardous Waste' trashbin"
+                        >
+                    </div>                    
+                    <div class="trashbin">
+                        <img
+                            id="trashbin-black"
+                            src="../images/trashbin-black-closed.png"
+                            alt="Black 'Residual Waste' trashbin"
+                        >
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <div class="gallery-grid">
+                    <video class="heading-video img-border"
+                        autoplay muted loop playsinline>
+                        <source src="../videos/trash-goblin-ribbons-turnaround.mp4" type="video/mp4">
+                    </video>
+                </div>      
+            </section>            
+
+            <!--PROJECT ROLE-->
+            <section>
+                <div id="project-role" class="container">
+                    <div>
+                        <h3>Project</h3>
+                        <p class="matemasie">Trash Goblin</p>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+        
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+
+            <button class="lightbox-prev left-button" aria-label="Previous image">
+                <span class="arrow-left-mask">
+                    <span class="arrow-left"></span>
+                </span>
+            </button>
+
+            <img id="lightbox-image" src="" alt="">
+
+            <button class="lightbox-next right-button" aria-label="Previous image">
+                <span class="arrow-right-mask">
+                    <span class="arrow-right"></span>
+                </span>
+            </button>
+
+            <div id="caption"></div>
+        </div>
+
+        <!--FOOTER-->
+        <div id="footer"></div>
+
+    </body>
+</html>

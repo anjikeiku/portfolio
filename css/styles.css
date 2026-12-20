@@ -605,15 +605,12 @@ input {
 }
 
 /*PROJECT IMAGE*/
-.project-image {    
+/* PROJECT IMAGE */
+.project-image {
     display: flex;
-
     height: 100%;
     width: 100%;
     overflow: hidden;
-
-    justify-content: center;
-    align-items: center;
 }
 
 .project-image img {
@@ -871,8 +868,11 @@ input {
 }
 
 .heading-video {
-    height: auto;
+    display: block;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
 .about-profile {
@@ -961,6 +961,14 @@ header {
     z-index: -1;
 
     background: white;
+}
+
+.bg-sand {
+    background-image: url("../images/sand-trashbin-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
 }
 
 /*HEADER WHEN SCROLLED*/
@@ -1173,7 +1181,7 @@ h4 {
 .quicksand-small {
     font-family: 'Quicksand';
     font-weight: normal;
-    font-size: 2rem;
+    font-size: 1.2rem;
 }
 
 p {
@@ -1194,6 +1202,10 @@ p {
 
 .pink {
     color:var(--pink);
+}
+
+.black {
+    color: var(--black);
 }
 
 .green {
@@ -1492,6 +1504,18 @@ button a{
     width: 100%;
     min-width: 0;
     box-sizing: border-box;
+}
+
+.trashbin {
+  display: inline-block;
+                
+  cursor: pointer;
+}
+
+.trashbin img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 /* TABLET / SMALL DESKTOP GRID */
