@@ -937,7 +937,7 @@ input {
 }
 
 /*HEADER*/
-header {
+header, #header {
     position: fixed;
     width: 100vw;
     height: auto;
@@ -1014,7 +1014,7 @@ header nav {
 }
 
 /*NAVIGATION LIST*/
-header nav ul {
+header nav ul, #header nav ul {
     display: flex;
     align-items: center;
     gap: 50px;
@@ -1025,14 +1025,14 @@ header nav ul {
 }
 
 /*NAVIGATION ITEMS*/
-header nav ul li {
+header nav ul li, #header nav ul li {
     float: none;
     margin: 0;
     padding: 0;
 }
 
 /*NAVIGATION LINKS*/
-header nav ul li a {
+header nav ul li a, #header nav ul li a{
     display: inline-block;
     position: relative;
 
@@ -1043,7 +1043,7 @@ header nav ul li a {
     text-decoration: none;
 }
 
-header nav ul li a::after {
+header nav ul li a::after, #header nav ul li a::after {
     content: "";
     position: absolute;
 
@@ -1063,11 +1063,11 @@ header nav ul li a::after {
     transition: transform 0.3s ease;
 }
 
-header nav ul li a:hover::after {
+header nav ul li a:hover::after, #header nav ul li a:hover::after {
     transform: translateX(-50%) scaleX(1);
 }
 
-header nav ul li a:hover:not(.active) {
+header nav ul li a:hover:not(.active), #header nav ul li a:hover:not(.active) {
     color: var(--pink);
 }
 
@@ -2292,14 +2292,11 @@ button a{
 
 .skill-list li {
     padding: 10px 20px 10px 20px;
-    margin: 0;
-
-    border: none;
-    border-radius: 25px;
-
-    background-color: #FFE6AB;
-
     transition: 0.3s ease;
+}
+
+.skill-list li img {
+    height: 100px;
 }
 
 .skill-list li:hover {

@@ -15,25 +15,6 @@ async function loadHeader() {
 
         headerContainer.innerHTML = data;
 
-        console.log('HEADER DIMENSIONS:', {
-    viewport: window.innerWidth,
-    header: headerContainer.getBoundingClientRect().width,
-    headerScrollWidth: headerContainer.scrollWidth,
-    documentWidth: document.documentElement.scrollWidth
-});
-
-headerContainer.querySelectorAll('*').forEach(element => {
-    const rect = element.getBoundingClientRect();
-
-    if (rect.right > window.innerWidth || rect.left < 0) {
-        console.log('HEADER OVERFLOW:', element, {
-            left: rect.left,
-            right: rect.right,
-            width: rect.width
-        });
-    }
-});
-
         // Correct header image paths
         headerContainer.querySelectorAll('[data-site-src]')
             .forEach(element => {
