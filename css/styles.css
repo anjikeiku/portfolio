@@ -358,10 +358,7 @@ map area {
     position: absolute;
 
     height: 100vh;
-    width: auto;
-    min-width: 100%;
-
-    max-width: none;
+    width: 100vw;
 
     object-fit: cover;
     z-index: 0;
@@ -942,9 +939,8 @@ input {
 /*HEADER*/
 header {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
+    width: 100vw;
+    height: auto;
     z-index: 1000;
 
     background: transparent;
@@ -962,6 +958,9 @@ header {
     padding: 20px 40px;
 
     box-sizing: border-box;
+
+    width: 100vw;
+    height: auto;
 
     /*Initially transparent*/
     background: transparent;
@@ -1010,6 +1009,8 @@ header.scrolled .div-header{
 header nav {
     display: flex;
     align-items: center;
+
+    max-width: 400px;
 }
 
 /*NAVIGATION LIST*/
@@ -1093,8 +1094,11 @@ footer div{
 }
 
 .div-socmed_links {
+    width: 100vw;
     margin: 10px auto 10px auto;
     padding: 0px;
+
+    overflow: hidden;
 }
 
 .div-socmed_links img {
