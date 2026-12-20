@@ -1,4 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Borel&family=Matemasie&family=Quicksand:wght@300..700&display=swap');
+@font-face {
+    font-family: 'Borel';
+    src: url('../fonts/Borel/Borel-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matemasie';
+    src: url('../fonts/Matemasie/Matemasie-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../fonts/Quicksand/Quicksand-VariableFont_wght.woff2') format('woff2');
+    font-weight: 300 700;
+    font-display: swap;
+}
 
 :root {
     --pink: #cc3858;
@@ -40,6 +59,8 @@ body {
     
     color: var(--black);
     text-align: center;
+
+    font-family: 'Quicksand';
 }
 
 .body-pink {
@@ -102,10 +123,6 @@ map area {
 
     align-items: center;
     justify-content: center;
-}
-
-.wrapper-slim {
-    max-width: 1600px;
 }
 
 .container {
@@ -1129,7 +1146,7 @@ footer div{
 }
 
 /*HEADERS AND TEXT*/
-h1, h2, h3, h4 {
+p, span, a, h1, h2, h3, h4, h5, h6 {
     font-family: 'Quicksand';
 }
 
@@ -1148,6 +1165,7 @@ h3 {
 h4 {
     font-size: 2rem;
 }
+
 /*h1*/
 .borel {
     font-family: 'Borel';
@@ -1182,10 +1200,6 @@ h4 {
     font-family: 'Quicksand';
     font-weight: normal;
     font-size: 1.2rem;
-}
-
-p {
-    font-family: 'Quicksand';
 }
 
 .big {
@@ -1238,7 +1252,6 @@ button {
     max-width: 200px;
     padding: 0 15px 0 15px;
 
-    font-family: 'Quicksand';
     font-size: 1rem;
     text-align: center;
     text-decoration: none;
@@ -1399,10 +1412,6 @@ button a{
         filter: var(--drop-shadow);
     }
 
-.mail-to {
-    font-family: 'Quicksand';
-}
-
 .linebreak {
     width: 100%;
     height: 5px;
@@ -1465,7 +1474,6 @@ button a{
     color: white;
     opacity: 0;
 
-    font-family: 'Quicksand';
     font-weight: bold;
     text-align: center;
     text-shadow: var(--drop-shadow);
@@ -2260,8 +2268,6 @@ button a{
 
     color: white;
     text-align: center;
-
-    font-family: 'Quicksand';
 }
 
 /*SKILL LIST*/
@@ -2276,7 +2282,6 @@ button a{
     margin: 0;
     padding: 0;
 
-    font-family: 'Quicksand';
     font-weight: bold;
     color: var(--pink);
 }
@@ -2311,8 +2316,6 @@ button a{
     text-align: left;
     display: flex;
     align-items: flex-start;
-
-    font-family: 'Quicksand';
 }
 
 .list-heart li::before {

@@ -1,4 +1,3 @@
-
 //WORK CATEGORIES
 const workCategories = {
     design: [
