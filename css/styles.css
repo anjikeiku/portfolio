@@ -2405,12 +2405,16 @@ button a{
         list-style: none;
     }
 
-    header nav ul li a {
+    header nav ul li a, #header nav ul li a{
         color: white;
         font-size: 1rem;
         font-weight: normal;
-    }  
+    } 
 
+    header nav ul li a::after, #header nav ul li a::after{
+        color: var(--yellow);
+    }  
+ 
     header.scrolled .div-header img {
         display: none;
 
